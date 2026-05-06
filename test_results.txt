@@ -1,0 +1,29 @@
+Financial Chatbot Test Results
+
+Query:
+What is the total revenue?
+
+Response:
+Microsoft 2023 Revenue: $211.9B
+Apple 2023 Revenue: $383.3B
+Tesla 2023 Revenue: $96.7B
+
+-----------------------------------
+
+Query:
+How has net income changed?
+
+Response:
+Microsoft maintained strong net income growth.
+Apple showed stable profitability.
+Tesla experienced major net income growth over the last 3 years.
+
+-----------------------------------
+
+Query:
+Tell me total assets
+
+Response:
+Microsoft Total Assets 2023: $411.9B
+Apple Total Assets 2023: $352.5B
+Tesla Total Assets 2023: $106.6B
